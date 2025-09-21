@@ -1,0 +1,92 @@
+.location-card {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.5rem;
+    background: var(--bg-card);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.location-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+    border-color: var(--accent);
+}
+
+.location-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    background: var(--bg-secondary);
+    transition: transform 0.3s ease;
+}
+
+.location-card:hover img {
+    transform: scale(1.05);
+}
+
+.location-card h3 {
+    margin: 0;
+    color: var(--text-primary);
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.location-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.location-card .town {
+    color: var(--accent);
+    font-size: 0.875rem;
+    font-weight: 500;
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    background: rgba(139, 92, 246, 0.1);
+    border-radius: 1rem;
+}
+
+.location-card .use {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    line-height: 1.6;
+    font-style: italic;
+    padding-left: 0.75rem;
+    border-left: 2px solid var(--accent);
+}
+
+.placeholder {
+    height: 180px;
+    border-radius: 8px;
+    background: repeating-linear-gradient(45deg, var(--bg-secondary) 0 10px, var(--bg-primary) 10px 20px);
+    display: grid;
+    place-items: center;
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    text-align: center;
+    padding: 1rem;
+}
+
+.placeholder a {
+    color: var(--accent);
+    text-decoration: none;
+    margin-top: 0.5rem;
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+    background: rgba(139, 92, 246, 0.1);
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.placeholder a:hover {
+    background: rgba(139, 92, 246, 0.2);
+    color: var(--accent-hover);
+}
